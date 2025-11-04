@@ -9,6 +9,9 @@ from fastapi.templating import Jinja2Templates
 
 from .storage import upload_bytes
 from .utils import redact_text, is_valid_phone
+from dotenv import load_dotenv
+load_dotenv()
+
 
 app = FastAPI()
 templates = Jinja2Templates(directory="app/templates")
